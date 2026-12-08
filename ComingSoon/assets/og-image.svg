@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <!-- PLACEHOLDER SOCIAL CARD — export a 1200×630 JPG/PNG for best support -->
+  <defs>
+    <radialGradient id="g" cx="24%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#1B2029"/>
+      <stop offset="100%" stop-color="#08090B"/>
+    </radialGradient>
+    <pattern id="grid" width="88" height="88" patternUnits="userSpaceOnUse">
+      <path d="M88 0H0V88" fill="none" stroke="#F2F3F5" stroke-opacity=".05"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <text x="880" y="470" text-anchor="middle" fill="none" stroke="#F2F3F5" stroke-opacity=".07"
+        font-family="Inter, Helvetica, Arial, sans-serif" font-size="360" font-weight="700"
+        letter-spacing="-14" transform="rotate(-5 880 470)">SOON</text>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif">
+    <circle cx="86" cy="76" r="5" fill="#E9A23B"/>
+    <text x="102" y="81" fill="#F2F3F5" fill-opacity=".55" font-size="15" font-weight="500"
+          letter-spacing="3.4">IN DEVELOPMENT</text>
+
+    <text x="82" y="300" fill="#F2F3F5" font-size="112" font-weight="700" letter-spacing="-4.5">SOMETHING</text>
+    <text x="82" y="400" fill="#F2F3F5" font-size="112" font-weight="700" letter-spacing="-4.5">NEW IS</text>
+    <text x="82" y="500" fill="#F2F3F5" fill-opacity=".6" font-size="112" font-weight="700" letter-spacing="-4.5">COMING.</text>
+
+    <text x="82" y="566" fill="#F2F3F5" fill-opacity=".38" font-size="15" font-weight="500"
+          letter-spacing="3.4">SEF PUBLICATIONS — EST. 2026</text>
+  </g>
+</svg>

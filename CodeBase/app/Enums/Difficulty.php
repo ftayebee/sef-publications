@@ -1,0 +1,18 @@
+<?php
+
+namespace App\Enums;
+
+enum Difficulty: string
+{
+    case Easy = 'easy';
+    case Medium = 'medium';
+    case Hard = 'hard';
+
+    /**
+     * @return list<string>
+     */
+    public static function values(): array
+    {
+        return array_column(self::cases(), 'value');
+    }
+}

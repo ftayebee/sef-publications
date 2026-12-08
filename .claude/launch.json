@@ -1,0 +1,11 @@
+{
+    "version": "0.0.1",
+    "configurations": [
+        {
+            "name": "sef-exam-care",
+            "runtimeExecutable": "php",
+            "runtimeArgs": ["CodeBase/artisan", "serve", "--host=127.0.0.1", "--port=8123"],
+            "port": 8123
+        }
+    ]
+}
